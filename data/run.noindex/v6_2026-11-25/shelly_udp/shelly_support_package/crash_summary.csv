@@ -1,0 +1,17 @@
+crash_reboot_local_PST,plug_uptime_at_crash_s,type,heap_free_bytes,largest_free_block_bytes,file
+2026-11-25 15:50,2297,Mem alloc fail -> abort,14944,472,coredump_1125_155016_cd1.txt
+2026-11-25 17:10,744,Mem alloc fail -> abort,16304,736,coredump_1125_171059_cd1.txt
+2026-11-25 19:30,5084,Mem alloc fail -> abort,15100,7,coredump_1125_193003_cd1.txt
+2026-11-25 21:22,5111,Mem alloc fail -> abort,16080,800,coredump_1125_212236_cd1.txt
+2026-11-25 23:33,5077,Mem alloc fail -> abort,10496,328,coredump_1125_233340_cd1.txt
+2026-11-26 10:42,39359,Mem alloc fail -> abort,14704,592,coredump_1126_104232_cd1.txt
+2026-11-26 11:57,868,Mem alloc fail -> abort,15696,560,coredump_1126_115722_cd1.txt
+2026-11-26 12:16,1165,WDT reset,,,coredump_1126_121653_cd1.txt
+2026-11-26 13:17,714,Mem alloc fail -> abort,14492,472,coredump_1126_131708_cd1.txt
+2026-11-27 07:50,65280,Mem alloc fail -> abort,3620,736,coredump_1127_075020_cd1.txt
+2026-11-27 11:35,10287,Mem alloc fail -> abort,16188,736,coredump_1127_113524_cd1.txt
+2026-11-27 17:47,17980,Mem alloc fail -> abort,13928,472,coredump_1127_174701_cd1.txt
+2026-11-28 03:16,34132,WDT reset,13928,472,coredump_1128_031709_cd2.txt
+2026-11-29 01:17,77999,Mem alloc fail -> abort,14756,544,coredump_1129_011722_cd1.txt
+2026-11-29 02:57,1716,Mem alloc fail -> abort,16132,736,coredump_1129_025740_cd1.txt
+2026-11-29 07:57,13891,Mem alloc fail -> abort,13592,256,coredump_1129_075758_cd1.txt

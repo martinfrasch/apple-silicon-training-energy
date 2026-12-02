@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+out/
+.DS_Store
+# run outputs: keep recordings and machine-specific files out of the repository
+quiet_state.json
+**/shelly/
+**/shelly_udp/*
+!**/shelly_udp/shelly_support_package/
+*.plist
+*.jsonl
+*.tmp
+step_test/
+selftest/

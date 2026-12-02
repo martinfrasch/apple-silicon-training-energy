@@ -1,0 +1,40 @@
+{
+ "script": "scripts/energy_instrument/session_repeatability.py",
+ "git_hash": "1543ac4357d1c20e6070aab400b0584266cffe10",
+ "git_dirty": [
+  "?? scripts/energy_instrument/session_repeatability.py"
+ ],
+ "label": "POST HOC, descriptive",
+ "measure": "GPU energy, mean of spans 7-14 per primary session",
+ "inputs": {
+  "experiment2_transformer": {
+   "path": "<work>/run.noindex/v5_2026-11-22/analysis_v5.json",
+   "sha256": "withheld"
+  },
+  "experiment3_transformer": {
+   "path": "<work>/run.noindex/v6_2026-11-25/split/analysis_transformer.json",
+   "sha256": "withheld"
+  },
+  "experiment3_cnn": {
+   "path": "<work>/run.noindex/v6_2026-11-25/split/analysis_cnn.json",
+   "sha256": "withheld"
+  }
+ },
+ "results": {
+  "experiment2_transformer": {
+   "n_sessions": 60,
+   "sd_log": 0.0009145928280107242,
+   "sd_percent": 0.09145928280107242
+  },
+  "experiment3_transformer": {
+   "n_sessions": 55,
+   "sd_log": 0.0002746232183434027,
+   "sd_percent": 0.02746232183434027
+  },
+  "experiment3_cnn": {
+   "n_sessions": 55,
+   "sd_log": 0.00022871571489576823,
+   "sd_percent": 0.022871571489576824
+  }
+ }
+}

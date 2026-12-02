@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the preprint."
+title: "Measuring training energy on Apple silicon: code and derived data"
+authors:
+  - family-names: Frasch
+    given-names: Martin G.
+    affiliation: "Institute on Human Development and Disability, University of Washington"
+license:
+  - MIT
+  - CC-BY-4.0
+repository-code: "https://github.com/martinfrasch/apple-silicon-training-energy"
+# PLACEHOLDER: add the arXiv identifier and the Zenodo DOI once they exist.
+preferred-citation:
+  type: article
+  title: "Measuring training energy on Apple silicon"
+  authors:
+    - family-names: Frasch
+      given-names: Martin G.
+      affiliation: "Institute on Human Development and Disability, University of Washington"
+  year: 2026
+  journal: "arXiv"
+  notes: "arXiv identifier to be added"

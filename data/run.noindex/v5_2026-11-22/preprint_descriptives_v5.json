@@ -1,0 +1,407 @@
+{
+ "meta": {
+  "script": "manuscript/energy_preprint/derive_v5_descriptives.py",
+  "source": "<work>/run.noindex/v5_2026-11-22/analysis_v5.json",
+  "source_sha256": "withheld",
+  "note": "descriptive, not pre-specified; analysed sessions 1-60 of the primary set; run_hours from the spans file (first to last span of those sessions)",
+  "spans": "<work>/run.noindex/v5_2026-11-22/spans.json",
+  "spans_sha256": "withheld",
+  "environment": {
+   "recorded_at": "2026-11-29T19:10:12-0800",
+   "host": "<host>",
+   "user": "<user>",
+   "os": "macOS-27.2.1-arm64-arm-64bit",
+   "machine": "arm64",
+   "python": "3.12.16",
+   "executable": "<venv>/bin/python",
+   "cpu_count": 30,
+   "argv": [
+    "derive_v5_descriptives.py"
+   ],
+   "env": {
+    "PYTORCH_ENABLE_MPS_FALLBACK": null,
+    "PYTORCH_MPS_HIGH_WATERMARK_RATIO": null,
+    "OMP_NUM_THREADS": null,
+    "MKL_NUM_THREADS": null,
+    "CUDA_VISIBLE_DEVICES": null,
+    "CUBLAS_WORKSPACE_CONFIG": null,
+    "PYTHONHASHSEED": null,
+    "PYTHONPATH": null,
+    "VIRTUAL_ENV": null,
+    "CONDA_DEFAULT_ENV": null
+   },
+   "packages_sha256": "1b00e2813263b70be3b0ce7ffa1fa6ab33a74a0ffe6a511283f5fb1d58dba515",
+   "packages": [
+    "Jinja2==3.1.6",
+    "MarkupSafe==3.0.4",
+    "PyYAML==6.0.3",
+    "anyio==4.16.0",
+    "click==8.5.1",
+    "cloudpickle==3.1.2",
+    "contourpy==1.4.0",
+    "cycler==0.12.1",
+    "defusedxml==0.7.1",
+    "et_xmlfile==2.0.0",
+    "filelock==4.2.10",
+    "fonttools==4.68.0",
+    "formulaic==1.2.2",
+    "fsspec==2026.9.0",
+    "git-filter-repo==2.47.0",
+    "h11==0.16.0",
+    "hf-xet==1.8.0",
+    "httpcore2==2.16.0",
+    "httpx2==2.16.0",
+    "huggingface_hub==2.4.0",
+    "idna==3.20",
+    "interface_meta==2.0.1",
+    "joblib==1.6.0",
+    "kiwisolver==1.5.1",
+    "lxml==6.1.3",
+    "matplotlib==3.11.2",
+    "mpmath==1.3.0",
+    "narwhals==2.28.0",
+    "networkx==3.7",
+    "numpy==2.5.4",
+    "openpyxl==3.1.5",
+    "packaging==26.3",
+    "pandas==3.1.1",
+    "patsy==1.0.3",
+    "pillow==13.0.0",
+    "pyEDFlib==0.1.42",
+    "pyparsing==3.3.3",
+    "python-dateutil==4.0.0",
+    "scikit-learn==1.9.1",
+    "scipy==1.18.1",
+    "setuptools==84.2.1",
+    "statsmodels==0.15.0",
+    "sympy==1.14.0",
+    "threadpoolctl==3.8.0",
+    "torch==2.15.0",
+    "tqdm==4.70.1",
+    "truststore==0.10.5",
+    "typing_extensions==4.16.0",
+    "tzdata==2026.6",
+    "wrapt==2.5.2",
+    "xlrd==2.0.2"
+   ],
+   "git_hash": "c6b3bb8ac20c45e5660ca226931b91d07fcb0984",
+   "git_dirty_files": [
+    "<unrelated file>"
+   ],
+   "file_sha256": {
+    "<repo>/manuscript/energy_preprint/derive_v5_descriptives.py": "withheld"
+   },
+   "macos": "27.2.1",
+   "chip": "Apple M5 Ultra",
+   "mem_bytes": "274877906944",
+   "power": "Now drawing from 'AC Power'",
+   "low_power_mode": [
+    "lowpowermode         0"
+   ],
+   "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+   "uptime": "19:10  up 8 days,  7:59, 27 users, load averages: 1.96 1.95 2.21",
+   "torch": {
+    "version": "2.15.0",
+    "mps": true,
+    "cuda": false,
+    "cuda_version": null,
+    "cudnn": null,
+    "deterministic_algorithms": false,
+    "num_threads": 10
+   }
+  }
+ },
+ "by_span_position": {
+  "1": {
+   "n": 60,
+   "seconds": 58.974486180146535,
+   "gpu_w": 96.32600063218416,
+   "die_C_start": 26.62720238095238,
+   "die_C_end": 47.119669642857154,
+   "pm_interior_w": 98.87182165975989,
+   "wall_interior_w": 227.82741951794944,
+   "ratio_geomean": 2.2475227763611283,
+   "n_ratio": 56,
+   "share_thermal_nominal_min": 1.0
+  },
+  "2": {
+   "n": 60,
+   "seconds": 58.96924266815186,
+   "gpu_w": 98.03166460658385,
+   "die_C_start": 38.34835714285714,
+   "die_C_end": 55.0747380952381,
+   "pm_interior_w": 100.56905231237893,
+   "wall_interior_w": 232.1236763396104,
+   "ratio_geomean": 2.25163306939181,
+   "n_ratio": 58,
+   "share_thermal_nominal_min": 1.0
+  },
+  "3": {
+   "n": 60,
+   "seconds": 58.98036934932073,
+   "gpu_w": 99.52809754726306,
+   "die_C_start": 45.333008928571424,
+   "die_C_end": 60.819250000000004,
+   "pm_interior_w": 102.1274941235556,
+   "wall_interior_w": 235.89069297724768,
+   "ratio_geomean": 2.2544879217354086,
+   "n_ratio": 56,
+   "share_thermal_nominal_min": 1.0
+  },
+  "4": {
+   "n": 60,
+   "seconds": 58.97634477615357,
+   "gpu_w": 100.84599234386151,
+   "die_C_start": 50.493761904761904,
+   "die_C_end": 65.33291666666668,
+   "pm_interior_w": 103.51801732942505,
+   "wall_interior_w": 239.4235366047737,
+   "ratio_geomean": 2.2508889260753424,
+   "n_ratio": 56,
+   "share_thermal_nominal_min": 1.0
+  },
+  "5": {
+   "n": 60,
+   "seconds": 58.992262891928355,
+   "gpu_w": 101.83202715442857,
+   "die_C_start": 54.525690476190476,
+   "die_C_end": 68.44333333333334,
+   "pm_interior_w": 104.56905635209306,
+   "wall_interior_w": 242.18827336866073,
+   "ratio_geomean": 2.2527464244038318,
+   "n_ratio": 53,
+   "share_thermal_nominal_min": 1.0
+  },
+  "6": {
+   "n": 60,
+   "seconds": 58.984812613328295,
+   "gpu_w": 102.21740299304362,
+   "die_C_start": 56.98540476190477,
+   "die_C_end": 69.3905,
+   "pm_interior_w": 104.90822841823937,
+   "wall_interior_w": 243.39762543381664,
+   "ratio_geomean": 2.2501412279010293,
+   "n_ratio": 55,
+   "share_thermal_nominal_min": 1.0
+  },
+  "7": {
+   "n": 60,
+   "seconds": 58.99097793499629,
+   "gpu_w": 102.11663428484006,
+   "die_C_start": 57.473714285714294,
+   "die_C_end": 69.0115,
+   "pm_interior_w": 104.77125054719117,
+   "wall_interior_w": 243.22356589610294,
+   "ratio_geomean": 2.2495084920362407,
+   "n_ratio": 54,
+   "share_thermal_nominal_min": 1.0
+  },
+  "8": {
+   "n": 60,
+   "seconds": 58.982286953926085,
+   "gpu_w": 101.92064517282599,
+   "die_C_start": 56.96004761904762,
+   "die_C_end": 68.41007142857143,
+   "pm_interior_w": 104.61005847056254,
+   "wall_interior_w": 242.89392141047136,
+   "ratio_geomean": 2.2493287263642356,
+   "n_ratio": 54,
+   "share_thermal_nominal_min": 1.0
+  },
+  "9": {
+   "n": 60,
+   "seconds": 58.99766020774841,
+   "gpu_w": 101.75889154422303,
+   "die_C_start": 56.38626190476191,
+   "die_C_end": 67.98167559523809,
+   "pm_interior_w": 104.57272519560765,
+   "wall_interior_w": 242.72444725561297,
+   "ratio_geomean": 2.2467560435861498,
+   "n_ratio": 56,
+   "share_thermal_nominal_min": 1.0
+  },
+  "10": {
+   "n": 60,
+   "seconds": 58.97983897527059,
+   "gpu_w": 101.67728044947044,
+   "die_C_start": 56.02347619047619,
+   "die_C_end": 67.69222619047619,
+   "pm_interior_w": 104.3881793192127,
+   "wall_interior_w": 242.30238779546562,
+   "ratio_geomean": 2.247932009712466,
+   "n_ratio": 57,
+   "share_thermal_nominal_min": 1.0
+  },
+  "11": {
+   "n": 60,
+   "seconds": 58.990058434009555,
+   "gpu_w": 101.6125957108448,
+   "die_C_start": 55.81871428571427,
+   "die_C_end": 67.55593154761905,
+   "pm_interior_w": 104.33714824535484,
+   "wall_interior_w": 242.2330190999376,
+   "ratio_geomean": 2.249316231631511,
+   "n_ratio": 58,
+   "share_thermal_nominal_min": 1.0
+  },
+  "12": {
+   "n": 60,
+   "seconds": 58.97839394410451,
+   "gpu_w": 101.59933040011036,
+   "die_C_start": 55.72964285714285,
+   "die_C_end": 67.49038988095238,
+   "pm_interior_w": 104.22260864527513,
+   "wall_interior_w": 242.01645851195548,
+   "ratio_geomean": 2.250864257091196,
+   "n_ratio": 57,
+   "share_thermal_nominal_min": 1.0
+  },
+  "13": {
+   "n": 60,
+   "seconds": 58.99000844160716,
+   "gpu_w": 101.57602618410064,
+   "die_C_start": 55.678261904761904,
+   "die_C_end": 67.48551785714287,
+   "pm_interior_w": 104.28890130049513,
+   "wall_interior_w": 242.1865092247208,
+   "ratio_geomean": 2.2491234022284914,
+   "n_ratio": 56,
+   "share_thermal_nominal_min": 1.0
+  },
+  "14": {
+   "n": 60,
+   "seconds": 58.978143350283304,
+   "gpu_w": 101.60111734800897,
+   "die_C_start": 55.67050000000001,
+   "die_C_end": 67.48492857142858,
+   "pm_interior_w": 104.23483697242183,
+   "wall_interior_w": 242.13582664265923,
+   "ratio_geomean": 2.249983034741883,
+   "n_ratio": 58,
+   "share_thermal_nominal_min": 1.0
+  }
+ },
+ "absolute": {
+  "span_pm_interior_w": 103.57066992082663,
+  "span_wall_interior_w": 240.01880481728534,
+  "gap_pm_interior_w": 1.4025976479720899,
+  "gap_wall_interior_w": 10.171370972811896,
+  "increment_wall_w": 229.82941664638588,
+  "increment_pm_w": 102.14541910893536,
+  "increment_pm_w_range": [
+   96.69065554754592,
+   105.05375960048303
+  ],
+  "cpu_share_of_onchip_span_energy": 0.024150092697179635,
+  "ane_j_max": 0.0
+ },
+ "per_session_extremes": {
+  "P_3": {
+   "min": -0.013191427916267817,
+   "max": -0.0024417317425029506
+  },
+  "P_6": {
+   "min": 0.004416451132855936,
+   "max": 0.006191439506320506
+  },
+  "R_3": {
+   "min": 0.008277333706334938,
+   "max": 0.017449808150576084
+  },
+  "R_6": {
+   "min": 0.0046614835338583994,
+   "max": 0.006463720578717253
+  }
+ },
+ "secondary_measures_w6": {
+  "cpu_gpu_net_session": {
+   "n": 56,
+   "P_6_T_min": {
+    "est": 0.005368816949204897,
+    "ci90": [
+     0.0017502453932881227,
+     0.008987388505121673
+    ]
+   },
+   "P_6_T_max": {
+    "est": 0.005181116089620518,
+    "ci90": [
+     0.0009051245069100922,
+     0.009457107672330944
+    ]
+   },
+   "R_6_T_min": {
+    "est": 0.008662759072976705,
+    "ci90": [
+     0.0011037188941019557,
+     0.016221799251851455
+    ]
+   },
+   "R_6_T_max": {
+    "est": 0.007833581844593127,
+    "ci90": [
+     -0.0010987804643371926,
+     0.01676594415352345
+    ]
+   }
+  },
+  "wall_plateau_net": {
+   "n": 42,
+   "P_6_T_min": {
+    "est": 0.0070913560417420855,
+    "ci90": [
+     -0.003990144782248918,
+     0.01817285686573309
+    ]
+   },
+   "P_6_T_max": {
+    "est": 0.0014887410493969002,
+    "ci90": [
+     -0.010325095357087923,
+     0.013302577455881722
+    ]
+   },
+   "R_6_T_min": {
+    "est": 0.013300267253381112,
+    "ci90": [
+     -0.0005338344112875894,
+     0.027134368918049816
+    ]
+   },
+   "R_6_T_max": {
+    "est": 0.014962015646907594,
+    "ci90": [
+     0.00021366914647258373,
+     0.029710362147342604
+    ]
+   }
+  }
+ },
+ "meter": {
+  "readings": 876630,
+  "zero_readings": 92579,
+  "request_errors": 104,
+  "apower_integral_j": 13730371.066595294,
+  "aenergy_counter_j": 12695904.0,
+  "cooldown_counter_over_held": 1.000147307755867,
+  "cooldown_sessions_with_both": 43,
+  "max_idle_gpu_w": 0.12739203796030688
+ },
+ "resid_lag1": {
+  "P_0": 0.35486888336663985,
+  "R_0": 0.4205209401249773,
+  "P_1": 0.3049250329937443,
+  "R_1": 0.3478691890320513,
+  "P_2": 0.17418839123086333,
+  "R_2": 0.25036970806331643,
+  "P_3": 0.26285540372093186,
+  "R_3": 0.2590839978737467,
+  "P_4": 0.2630370305742077,
+  "R_4": 0.2046019924513441,
+  "P_5": 0.45745046547217366,
+  "R_5": 0.3565324802064463,
+  "P_6": 0.09732927500807054,
+  "R_6": 0.070517971578767
+ },
+ "run_hours": 44.43149622731739
+}
