@@ -3,9 +3,29 @@
   "upload_type": "software",
   "description": "<p>Code, pre-specifications and derived results for the preprint <em>Measuring training energy on Apple silicon</em>.</p><p>The study asks whether Apple's <code>powermetrics</code> energy counters track an external wall meter during neural-network training, and at what ratio, and how many unmeasured warm-up spans remove the thermal warm-up transient from per-span GPU energy. It ran three pre-specified experiments on one Mac Studio (Apple M5 Ultra). The raw recordings are deposited in a separate record. No human or animal data are involved.</p>",
   "creators": [
-    {"name": "Frasch, Martin G.", "affiliation": "Institute on Human Development and Disability, University of Washington"}
+    {
+      "name": "Frasch, Martin G.",
+      "affiliation": "Institute on Human Development and Disability, University of Washington"
+    }
   ],
   "license": "MIT",
-  "keywords": ["energy measurement", "Apple silicon", "powermetrics", "GPU energy", "wall power", "neural-network training", "thermal warm-up", "reproducibility", "pre-registration"],
-  "access_right": "open"
+  "keywords": [
+    "energy measurement",
+    "Apple silicon",
+    "powermetrics",
+    "GPU energy",
+    "wall power",
+    "neural-network training",
+    "thermal warm-up",
+    "reproducibility",
+    "pre-registration"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24763885",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset"
+    }
+  ]
 }

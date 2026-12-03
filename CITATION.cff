@@ -9,10 +9,18 @@ license:
   - MIT
   - CC-BY-4.0
 repository-code: "https://github.com/martinfrasch/apple-silicon-training-energy"
-# PLACEHOLDER: add the arXiv identifier and the Zenodo DOI once they exist.
+doi: "10.5281/zenodo.24763514"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24763514"
+    description: "Code, pre-specifications and derived results (all versions)"
+  - type: doi
+    value: "10.5281/zenodo.24763885"
+    description: "Raw recordings"
+# The arXiv identifier is added once the preprint is posted.
 preferred-citation:
   type: article
-  title: "Measuring training energy on Apple silicon"
+  title: "Measuring deep-learning training energy on Apple silicon: on-chip counters against a wall meter, and a thermal warm-up transient"
   authors:
     - family-names: Frasch
       given-names: Martin G.

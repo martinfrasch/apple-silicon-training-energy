@@ -1,6 +1,21 @@
 # Measuring training energy on Apple silicon
 
+[![Code DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24763514.svg)](https://doi.org/10.5281/zenodo.24763514)
+[![Data DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24763885.svg)](https://doi.org/10.5281/zenodo.24763885)
+[![Code licence: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
+[![Data licence: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey.svg)](data/LICENSE)
+
 Code, pre-specifications and derived results for the preprint *Measuring training energy on Apple silicon* (arXiv identifier to be added).
+
+## How to cite
+
+If you use this code or data, please cite the preprint and the archived record you used:
+
+- **Preprint:** Frasch MG. *Measuring deep-learning training energy on Apple silicon: on-chip counters against a wall meter, and a thermal warm-up transient.* arXiv, 2026 (identifier to be added).
+- **Code, pre-specifications and derived results:** Frasch MG. *Measuring training energy on Apple silicon: code, pre-specifications and derived results.* Zenodo. [doi:10.5281/zenodo.24763514](https://doi.org/10.5281/zenodo.24763514) (all versions).
+- **Raw recordings:** Frasch MG. *Measuring training energy on Apple silicon: raw recordings.* Zenodo. [doi:10.5281/zenodo.24763885](https://doi.org/10.5281/zenodo.24763885).
+
+Machine-readable citation: [`CITATION.cff`](CITATION.cff) (GitHub's "Cite this repository" button uses it).
 
 The study asks two questions about Apple's `powermetrics` energy counters during neural-network training:
 
@@ -55,7 +70,7 @@ This recomputes the post hoc session-to-session repeatability reported in the Di
 
 ### From the raw recordings (data deposit)
 
-Download the deposit (DOI to be added) into `$ENERGY_WORK` so that it holds `run.noindex/` and the `room_eve_*` folders, and decompress the recordings with `zstd -d --long=27`.
+Download the deposit ([doi:10.5281/zenodo.24763885](https://doi.org/10.5281/zenodo.24763885)) into `$ENERGY_WORK`: unzip `session_and_meter_files.zip` there, so that it holds `run.noindex/` and the `room_eve_*` folders, put the four `powermetrics` recordings where the deposit's README says, and decompress them with `zstd -d --long=27`.
 
 | Output | Command |
 |---|---|
@@ -124,9 +139,11 @@ md5 cifar-10-binary.tar.gz    # macOS; on Linux: md5sum
   `shelly_udp_log.py` keeps the plug's UDP debug log, and `shelly_extract_coredumps.py`, `shelly_redact_coredumps.py` and `shelly_review_udp.py` read the crash reports from it.
 - A `powermetrics` reading is the chip's own estimate; the wall meter was not calibrated, so absolute wall values carry its gain error.
 
-## Licence and citation
+## Licence
 
-Code: MIT License (`LICENSE`).
-Derived data in `data/`: CC BY 4.0 (`data/LICENSE`).
-Figures (`figures/`) and pre-specifications (`prespec/`): CC BY 4.0.
-Please cite the preprint (`CITATION.cff`).
+- **Code:** MIT License ([`LICENSE`](LICENSE)).
+- **Derived data in `data/`:** CC BY 4.0 ([`data/LICENSE`](data/LICENSE)).
+- **Figures (`figures/`) and pre-specifications (`prespec/`):** CC BY 4.0.
+- **Raw recordings (Zenodo, [doi:10.5281/zenodo.24763885](https://doi.org/10.5281/zenodo.24763885)):** CC BY 4.0.
+
+For citation, see [How to cite](#how-to-cite) at the top.
